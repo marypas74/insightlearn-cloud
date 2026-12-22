@@ -1,6 +1,6 @@
 # InsightLearn
 
-**InsightLearn** è una piattaforma italiana di e-learning con un **AI Teaching Assistant** dedicato a ogni corso: conosce i contenuti della lezione, risponde in 24 lingue e si adatta al ritmo dello studente.
+**InsightLearn** è una piattaforma italiana di e-learning con un **AI Teaching Assistant** dedicato a ogni corso: conosce i contenuti della lezione, risponde in più lingue e si adatta al ritmo dello studente.
 
 🔗 **Sito**: [insightlearn.cloud](https://insightlearn.cloud)
 📄 **Info per agenti AI**: [insightlearn.cloud/llms.txt](https://insightlearn.cloud/llms.txt)
@@ -8,7 +8,7 @@
 ## Cosa offre
 
 - Corsi video gratuiti con sottotitoli e traduzioni generati via AI, in più lingue
-- AI Teaching Assistant contestuale per singolo corso (24 lingue)
+- AI Teaching Assistant contestuale per singolo corso, in più lingue
 - Quiz sui contenuti dei corsi
 - GDPR nativo — dati in UE
 
